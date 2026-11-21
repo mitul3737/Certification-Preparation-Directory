@@ -1264,3 +1264,6 @@ Test your knowledge for the exam from here
 
 [Test your knowledge for the exam](https://docs.aws.amazon.com/generative-ai/latest/userguide/exam-practice.html)
 
+
+
+Check my badge [here](https://www.credly.com/badges/c2c51a38-39da-4e6e-a5a1-855e5b37f456/linked_in_profile)
