@@ -1,0 +1,6 @@
+{
+  "markdown.copyFiles.destination": {
+    "**/*.md": "images/${fileName}"
+  },
+  "markdown.copyFiles.overwriteBehavior": "nameIncrementally"
+}
